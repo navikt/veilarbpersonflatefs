@@ -29,12 +29,41 @@ declare global {
 
 let track: (eventName: string, eventData: Record<string, any>) => void | undefined;
 
+const klientIdKey = 'veilarbpersonflatefs-analytics-klient-id';
+
+function hentKlientId(): string | undefined {
+	try {
+		let klientId = localStorage.getItem(klientIdKey);
+		if (!klientId) {
+			klientId = crypto.randomUUID();
+			localStorage.setItem(klientIdKey, klientId);
+		}
+		return klientId;
+	} catch {
+		return undefined;
+	}
+}
+
+function loggSkjermstorrelse() {
+	logAnalyticsEvent('skjermstorrelse', {
+		klientId: hentKlientId(),
+		skjermbredde: window.screen.width,
+		skjermhoyde: window.screen.height,
+		vindusbredde: window.innerWidth,
+		vindushoyde: window.innerHeight,
+		ytreVindusbredde: window.outerWidth,
+		ytreVindushoyde: window.outerHeight,
+		pikselratio: window.devicePixelRatio
+	});
+}
+
 export async function initAnalytics() {
 	waitForUmamiToAppearOnWindow
 		.then(() => {
 			track = (eventName: string, eventData: Record<string, any>) => {
 				window.umami!.track(eventName, eventData);
 			};
+			loggSkjermstorrelse();
 		})
 		.catch((e: Error) => {
 			// tslint:disable-next-line:no-console
