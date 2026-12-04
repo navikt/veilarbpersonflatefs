@@ -1,3 +1,5 @@
+import { hentVeilederOgEnheter } from '../api/modiacontextholder';
+
 const timeoutMs = 5000;
 const waitForUmamiToAppearOnWindow = new Promise<void>((resolve, reject) => {
 	if (window.umami) return resolve();
@@ -29,24 +31,20 @@ declare global {
 
 let track: (eventName: string, eventData: Record<string, any>) => void | undefined;
 
-const klientIdKey = 'veilarbpersonflatefs-analytics-klient-id';
-
-function hentKlientId(): string | undefined {
+async function hentVeilederHash(): Promise<string | undefined> {
 	try {
-		let klientId = localStorage.getItem(klientIdKey);
-		if (!klientId) {
-			klientId = crypto.randomUUID();
-			localStorage.setItem(klientIdKey, klientId);
-		}
-		return klientId;
+		const { ident } = await hentVeilederOgEnheter();
+		const input = new TextEncoder().encode(`veilarbpersonflatefs:${ident}`);
+		const hash = await crypto.subtle.digest('SHA-256', input);
+		return Array.from(new Uint8Array(hash), b => ('0' + b.toString(16)).slice(-2)).join('');
 	} catch {
 		return undefined;
 	}
 }
 
-function loggSkjermstorrelse() {
+async function loggSkjermstorrelse() {
 	logAnalyticsEvent('skjermstorrelse', {
-		klientId: hentKlientId(),
+		veilederHash: await hentVeilederHash(),
 		skjermbredde: window.screen.width,
 		skjermhoyde: window.screen.height,
 		vindusbredde: window.innerWidth,
