@@ -1,4 +1,5 @@
 export interface HentVeilederOgEnheterResponse {
+	ident: string;
 	navn: string;
 	fornavn: string;
 	etternavn: string;
