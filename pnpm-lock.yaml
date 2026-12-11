@@ -12,8 +12,8 @@ importers:
         specifier: ^0.7.5
         version: 0.7.5(@grafana/faro-react@2.8.2(react-dom@19.1.0(react@19.1.0))(react-router-dom@7.18.1(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-router@8.3.0(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(supports-color@5.5.0))(react-dom@19.1.0(react@19.1.0))(react-router-dom@7.18.1(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react-router@8.3.0(react-dom@19.1.0(react@19.1.0))(react@19.1.0))(react@19.1.0)(supports-color@5.5.0)
       '@navikt/aksel-icons':
-        specifier: ^8.3.0
-        version: 8.15.0
+        specifier: ^8.24.0
+        version: 8.24.0
       '@navikt/ds-css':
         specifier: ^8.3.0
         version: 8.15.0
@@ -824,8 +824,8 @@ packages:
       '@emnapi/core': ^1.7.1
       '@emnapi/runtime': ^1.7.1
 
-  '@navikt/aksel-icons@8.15.0':
-    resolution: {integrity: sha512-+A/jWvZaMWkuG0SiG2GdJK0rlLTi/EIccV/3ax+y2hI9CmIqDzyUR9yflr24Q9wy2xwKY212kfrphSnVy1Zgiw==, tarball: https://npm.pkg.github.com/download/@navikt/aksel-icons/8.15.0/c8e11e3fe44d081727f36ec526b05f36859b8c4e}
+  '@navikt/aksel-icons@8.24.0':
+    resolution: {integrity: sha512-Idx1iSyyzP1cvc0p6bNo/aAMN23gdj1CBvP3OTbUSfy/PFJNCrd9B9PMpz5V+FMDtc4Ii1oH8TGtuUuZP3psSQ==, tarball: https://npm.pkg.github.com/download/@navikt/aksel-icons/8.24.0/428b0c6f7dd71d6014b3152ce86d389b88a912be}
 
   '@navikt/ds-css@8.15.0':
     resolution: {integrity: sha512-eRrXG4qZ90M/SLp40URG81TWDXP7RTAYec5QdYMfJ/P55ahXBFI1fm2EyjWDGpEldGBOEdr/wPq57m6x01gcnA==, tarball: https://npm.pkg.github.com/download/@navikt/ds-css/8.15.0/7241ddaf993ca7e42a23cdcfd6cb716c9105bb6e}
@@ -3210,7 +3210,7 @@ snapshots:
       '@tybys/wasm-util': 0.10.3
     optional: true
 
-  '@navikt/aksel-icons@8.15.0': {}
+  '@navikt/aksel-icons@8.24.0': {}
 
   '@navikt/ds-css@8.15.0': {}
 
@@ -3218,7 +3218,7 @@ snapshots:
     dependencies:
       '@floating-ui/react': 0.27.19(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       '@floating-ui/react-dom': 2.1.9(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
-      '@navikt/aksel-icons': 8.15.0
+      '@navikt/aksel-icons': 8.24.0
       '@navikt/ds-tokens': 8.15.0
       '@types/react': 19.1.0
       date-fns: 4.4.0
