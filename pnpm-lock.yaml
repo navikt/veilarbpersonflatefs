@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@nais/apm':
         specifier: ^0.7.5
-        version: 0.7.5(@grafana/faro-react@2.8.2(react-dom@19.1.0(react@19.3.1))(react-router-dom@7.18.1(react-dom@19.1.0(react@19.3.1))(react@19.3.1))(react-router@8.3.0(react-dom@19.1.0(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@5.5.0))(react-dom@19.1.0(react@19.3.1))(react-router-dom@7.18.1(react-dom@19.1.0(react@19.3.1))(react@19.3.1))(react-router@8.3.0(react-dom@19.1.0(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@5.5.0)
+        version: 0.7.5(@grafana/faro-react@2.8.2(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-router@8.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@5.5.0))(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-router@8.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@5.5.0)
       '@navikt/aksel-icons':
         specifier: ^8.3.0
         version: 8.15.0
@@ -19,10 +19,10 @@ importers:
         version: 8.15.0
       '@navikt/ds-react':
         specifier: ^8.3.0
-        version: 8.15.0(@types/react@19.3.3)(react-dom@19.1.0(react@19.3.1))(react@19.3.1)
+        version: 8.15.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@navikt/navspa':
         specifier: ^6.2.0
-        version: 6.2.0(react-dom@19.1.0(react@19.3.1))(react@19.3.1)
+        version: 6.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       classnames:
         specifier: 2.5.1
         version: 2.5.1
@@ -30,8 +30,8 @@ importers:
         specifier: 19.3.1
         version: 19.3.1
       react-dom:
-        specifier: 19.1.0
-        version: 19.1.0(react@19.3.1)
+        specifier: 19.3.1
+        version: 19.3.1(react@19.3.1)
       regenerator-runtime:
         specifier: 0.14.1
         version: 0.14.1
@@ -44,13 +44,13 @@ importers:
     devDependencies:
       '@testing-library/react':
         specifier: ^16.3.3
-        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.1.1(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.1.0(react@19.3.1))(react@19.3.1)
+        version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@types/react':
         specifier: 19.3.3
         version: 19.3.3
       '@types/react-dom':
-        specifier: 19.1.1
-        version: 19.1.1(@types/react@19.3.3)
+        specifier: 19.3.0
+        version: 19.3.0(@types/react@19.3.3)
       '@types/react-modal':
         specifier: 3.16.3
         version: 3.16.3
@@ -1179,10 +1179,10 @@ packages:
   '@types/estree@1.0.10':
     resolution: {integrity: sha512-lTyOMnOcmRBzdCv6/4zUZCrEhV0xrqQiUZBZtVcbmLHBXKLnN8q89v/wKRF/Q0HbwVsqbIG3o5HDoFl9sduM+g==}
 
-  '@types/react-dom@19.1.1':
-    resolution: {integrity: sha512-jFf/woGTVTjUJsl2O7hcopJ1r0upqoq/vIOoCj0yLh3RIXxWcljlpuZ+vEBRXsymD1jhfeJrlyTy/S1UW+4y1w==}
+  '@types/react-dom@19.3.0':
+    resolution: {integrity: sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q==}
     peerDependencies:
-      '@types/react': ^19.0.0
+      '@types/react': ^19.3.0
 
   '@types/react-modal@3.16.3':
     resolution: {integrity: sha512-xXuGavyEGaFQDgBv4UVm8/ZsG+qxeQ7f77yNrW3n+1J6XAstUy5rYHeIHPh1KzsGc6IkCIdu6lQ2xWzu1jBTLg==}
@@ -1843,10 +1843,10 @@ packages:
     peerDependencies:
       react: '>=16.8.0'
 
-  react-dom@19.1.0:
-    resolution: {integrity: sha512-Xs1hdnE+DyKgeHJeJznQmYMIBG3TKIHJJT95Q58nHLSrElKlGQqDTR2HQ9fx5CN/Gk6Vh/kupBTDLU11/nDk/g==}
+  react-dom@19.3.1:
+    resolution: {integrity: sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==}
     peerDependencies:
-      react: ^19.1.0
+      react: ^19.3.1
 
   react-is@16.13.1:
     resolution: {integrity: sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ==}
@@ -1946,8 +1946,8 @@ packages:
     resolution: {integrity: sha512-xAg7SOnEhrm5zI3puOOKyy1OMcMlIJZYNJY7xLBwSze0UjhPLnWfj2GF2EpT0jmzaJKIWKHLsaSSajf35bcYnA==}
     engines: {node: '>=v12.22.7'}
 
-  scheduler@0.26.0:
-    resolution: {integrity: sha512-NlHwttCI/l5gCPR3D1nNXtWABUmBwvZpEQiD4IXSbIDq8BzLIK/7Ir5gTFSGZDUu37K5cMNp0hFtzO38sC7gWA==}
+  scheduler@0.28.0:
+    resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
 
   semver@5.7.2:
     resolution: {integrity: sha512-cBznnQ9KjJqU67B52RMC65CMarK2600WFnbkcaiwWq3xy/5haFJlshgnpjovMVJ+Hff49d8GEn0b87C5pDQ10g==}
@@ -3048,18 +3048,18 @@ snapshots:
       '@floating-ui/core': 1.8.0
       '@floating-ui/utils': 0.2.12
 
-  '@floating-ui/react-dom@2.1.9(react-dom@19.1.0(react@19.3.1))(react@19.3.1)':
+  '@floating-ui/react-dom@2.1.9(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@floating-ui/dom': 1.8.0
       react: 19.3.1
-      react-dom: 19.1.0(react@19.3.1)
+      react-dom: 19.3.1(react@19.3.1)
 
-  '@floating-ui/react@0.27.19(react-dom@19.1.0(react@19.3.1))(react@19.3.1)':
+  '@floating-ui/react@0.27.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@floating-ui/react-dom': 2.1.9(react-dom@19.1.0(react@19.3.1))(react@19.3.1)
+      '@floating-ui/react-dom': 2.1.9(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@floating-ui/utils': 0.2.12
       react: 19.3.1
-      react-dom: 19.1.0(react@19.3.1)
+      react-dom: 19.3.1(react@19.3.1)
       tabbable: 6.5.0
 
   '@floating-ui/utils@0.2.12': {}
@@ -3069,16 +3069,16 @@ snapshots:
       '@opentelemetry/api': 1.10.0
       '@opentelemetry/otlp-transformer': 0.223.2(@opentelemetry/api@1.10.0)
 
-  '@grafana/faro-react@2.8.2(react-dom@19.1.0(react@19.3.1))(react-router-dom@7.18.1(react-dom@19.1.0(react@19.3.1))(react@19.3.1))(react-router@8.3.0(react-dom@19.1.0(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@5.5.0)':
+  '@grafana/faro-react@2.8.2(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-router@8.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@5.5.0)':
     dependencies:
       '@grafana/faro-web-sdk': 2.12.1
       '@grafana/faro-web-tracing': 2.12.1(supports-color@5.5.0)
       hoist-non-react-statics: 3.3.2
       react: 19.3.1
     optionalDependencies:
-      react-dom: 19.1.0(react@19.3.1)
-      react-router: 8.3.0(react-dom@19.1.0(react@19.3.1))(react@19.3.1)
-      react-router-dom: 7.18.1(react-dom@19.1.0(react@19.3.1))(react@19.3.1)
+      react-dom: 19.3.1(react@19.3.1)
+      react-router: 8.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react-router-dom: 7.18.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -3188,18 +3188,18 @@ snapshots:
       outvariant: 1.4.3
       strict-event-emitter: 0.5.1
 
-  '@nais/apm@0.7.5(@grafana/faro-react@2.8.2(react-dom@19.1.0(react@19.3.1))(react-router-dom@7.18.1(react-dom@19.1.0(react@19.3.1))(react@19.3.1))(react-router@8.3.0(react-dom@19.1.0(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@5.5.0))(react-dom@19.1.0(react@19.3.1))(react-router-dom@7.18.1(react-dom@19.1.0(react@19.3.1))(react@19.3.1))(react-router@8.3.0(react-dom@19.1.0(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@5.5.0)':
+  '@nais/apm@0.7.5(@grafana/faro-react@2.8.2(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-router@8.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@5.5.0))(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-router@8.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@5.5.0)':
     dependencies:
-      '@grafana/faro-react': 2.8.2(react-dom@19.1.0(react@19.3.1))(react-router-dom@7.18.1(react-dom@19.1.0(react@19.3.1))(react@19.3.1))(react-router@8.3.0(react-dom@19.1.0(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@5.5.0)
+      '@grafana/faro-react': 2.8.2(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-router@8.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(supports-color@5.5.0)
       '@grafana/faro-web-sdk': 2.12.1
       '@grafana/faro-web-tracing': 2.12.1(supports-color@5.5.0)
       '@grafana/rrweb': 2.0.0-grafana.2
       '@grafana/rrweb-snapshot': 2.0.0-grafana.2
       fflate: 0.8.3
       react: 19.3.1
-      react-dom: 19.1.0(react@19.3.1)
-      react-router: 8.3.0(react-dom@19.1.0(react@19.3.1))(react@19.3.1)
-      react-router-dom: 7.18.1(react-dom@19.1.0(react@19.3.1))(react@19.3.1)
+      react-dom: 19.3.1(react@19.3.1)
+      react-router: 8.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react-router-dom: 7.18.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -3214,25 +3214,25 @@ snapshots:
 
   '@navikt/ds-css@8.15.0': {}
 
-  '@navikt/ds-react@8.15.0(@types/react@19.3.3)(react-dom@19.1.0(react@19.3.1))(react@19.3.1)':
+  '@navikt/ds-react@8.15.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@floating-ui/react': 0.27.19(react-dom@19.1.0(react@19.3.1))(react@19.3.1)
-      '@floating-ui/react-dom': 2.1.9(react-dom@19.1.0(react@19.3.1))(react@19.3.1)
+      '@floating-ui/react': 0.27.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@floating-ui/react-dom': 2.1.9(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@navikt/aksel-icons': 8.15.0
       '@navikt/ds-tokens': 8.15.0
       '@types/react': 19.3.3
       date-fns: 4.4.0
       react: 19.3.1
       react-day-picker: 9.14.0(react@19.3.1)
-      react-dom: 19.1.0(react@19.3.1)
+      react-dom: 19.3.1(react@19.3.1)
 
   '@navikt/ds-tokens@8.15.0': {}
 
-  '@navikt/navspa@6.2.0(react-dom@19.1.0(react@19.3.1))(react@19.3.1)':
+  '@navikt/navspa@6.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       loadjs: 4.3.0
       react: 19.3.1
-      react-dom: 19.1.0(react@19.3.1)
+      react-dom: 19.3.1(react@19.3.1)
 
   '@open-draft/deferred-promise@2.2.0': {}
 
@@ -3495,15 +3495,15 @@ snapshots:
       picocolors: 1.1.1
       pretty-format: 27.5.1
 
-  '@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.1.1(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.1.0(react@19.3.1))(react@19.3.1)':
+  '@testing-library/react@16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@babel/runtime': 7.29.10
       '@testing-library/dom': 10.4.2
       react: 19.3.1
-      react-dom: 19.1.0(react@19.3.1)
+      react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
       '@types/react': 19.3.3
-      '@types/react-dom': 19.1.1(@types/react@19.3.3)
+      '@types/react-dom': 19.3.0(@types/react@19.3.3)
 
   '@tybys/wasm-util@0.10.3':
     dependencies:
@@ -3546,7 +3546,7 @@ snapshots:
 
   '@types/estree@1.0.10': {}
 
-  '@types/react-dom@19.1.1(@types/react@19.3.3)':
+  '@types/react-dom@19.3.0(@types/react@19.3.3)':
     dependencies:
       '@types/react': 19.3.3
 
@@ -4147,10 +4147,10 @@ snapshots:
       date-fns-jalali: 4.1.0-0
       react: 19.3.1
 
-  react-dom@19.1.0(react@19.3.1):
+  react-dom@19.3.1(react@19.3.1):
     dependencies:
       react: 19.3.1
-      scheduler: 0.26.0
+      scheduler: 0.28.0
 
   react-is@16.13.1: {}
 
@@ -4158,26 +4158,26 @@ snapshots:
 
   react-refresh@0.17.0: {}
 
-  react-router-dom@7.18.1(react-dom@19.1.0(react@19.3.1))(react@19.3.1):
+  react-router-dom@7.18.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
-      react-dom: 19.1.0(react@19.3.1)
-      react-router: 7.18.1(react-dom@19.1.0(react@19.3.1))(react@19.3.1)
+      react-dom: 19.3.1(react@19.3.1)
+      react-router: 7.18.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
-  react-router@7.18.1(react-dom@19.1.0(react@19.3.1))(react@19.3.1):
+  react-router@7.18.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       cookie: 1.1.1
       react: 19.3.1
       set-cookie-parser: 2.7.2
     optionalDependencies:
-      react-dom: 19.1.0(react@19.3.1)
+      react-dom: 19.3.1(react@19.3.1)
 
-  react-router@8.3.0(react-dom@19.1.0(react@19.3.1))(react@19.3.1):
+  react-router@8.3.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       cookie-es: 3.1.1
       react: 19.3.1
     optionalDependencies:
-      react-dom: 19.1.0(react@19.3.1)
+      react-dom: 19.3.1(react@19.3.1)
 
   react@19.3.1: {}
 
@@ -4255,7 +4255,7 @@ snapshots:
     dependencies:
       xmlchars: 2.2.0
 
-  scheduler@0.26.0: {}
+  scheduler@0.28.0: {}
 
   semver@5.7.2: {}
 
