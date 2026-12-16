@@ -39,7 +39,7 @@ const Body = () => {
 	} else if (!fetchTilgangTilBruker.data) {
 		innhold = <IngenTilgangTilBruker />;
 	} else {
-		innhold = <SideInnhold />;
+		innhold = <SideInnhold key={aktivBrukerFnr} />;
 	}
 	return (
 		<>
